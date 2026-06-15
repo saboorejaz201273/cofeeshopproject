@@ -1,0 +1,376 @@
+/* 🔥 Navbar */
+.custom-navbar {
+    background: #000;
+    padding: 15px 0;
+}
+
+.logo {
+    color: #f4a261 !important;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: #ccc !important;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #f4a261 !important;
+}
+
+.menu-icon {
+    color: #f4a261;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+
+/* 🔥 Hero Section */
+.hero-section {
+    background: #000;
+    color: #fff;
+    padding: 80px 0;
+}
+
+.text-content h1 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.text-content h2 {
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+.text-content span {
+    color: #f4a261;
+}
+
+.text-content p {
+    color: #bbb;
+    margin: 20px 0;
+}
+
+.buttons .btn {
+    margin-right: 10px;
+    padding: 10px 20px;
+  
+}
+
+/* Main Button */
+.btn-main {
+    background: #f4a261;
+    color: #000;
+    border: none;
+}
+
+.btn-main:hover {
+    background: #fcf9f9;
+}
+
+/* Image */
+.coffee-img {
+    max-width: 90%;
+}
+/* Section Background */
+.about-section {
+    padding: 80px 0;
+    background: #f8f5f2;
+}
+.social-icons i:hover {
+    background: #ffcc00;  /* yellow color */
+    color: #000;
+    transform: translateY(-5px);
+}
+
+/* Image Circle */
+.about-img {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: auto;
+}
+
+.about-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.menu-section {
+    background: #000;
+    color: #fff;
+    padding: 80px 0;
+}
+
+.menu-section h2 {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.underline {
+    width: 60px;
+    height: 3px;
+    background: #f4a261;
+    margin: 0 auto 50px;
+}
+
+/* Menu Items */
+.menu-item {
+    margin-bottom: 40px;
+}
+
+/* Images */
+.menu-item img {
+    width: 180px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+/* Hover effect */
+.menu-item img:hover {
+    transform: scale(1.1);
+}
+
+/* Heading */
+.menu-item h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+/* Paragraph */
+.menu-item p {
+    color: #ccc;
+    font-size: 14px;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f8f8f8;
+}
+
+/* Section */
+.testimonial-section {
+  background: #f2eeee;
+}
+
+/* Title */
+.title {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.underline {
+  width: 50px;
+  height: 3px;
+  background: orange;
+  margin: 10px auto 40px;
+}
+
+/* Testimonial Card */
+.testimonial {
+  padding: 20px;
+}
+
+.testimonial h5 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.testimonial p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Circular Images */
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Arrows */
+.carousel-control-prev,
+.carousel-control-next {
+  width: 5%;
+}
+
+.arrow {
+  font-size: 30px;
+  color: orange;
+}
+
+/* Dots */
+.carousel-indicators button {
+  background-color: orange;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+/* Section */
+.gallery-section {
+  background: #efefef;
+}
+
+/* Title */
+.title {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.underline {
+  width: 50px;
+  height: 3px;
+  background: orange;
+  margin: 10px auto 30px;
+}
+
+/* Gallery Item */
+.gallery-item {
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  transition: 0.4s ease;
+}
+
+/* Hover Effect */
+.gallery-item:hover img {
+  transform: scale(1.1);
+  filter: brightness(70%);
+}
+
+/* Optional overlay effect */
+.gallery-item::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.2);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.gallery-item:hover::after {
+  opacity: 1;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #f4efef;
+}
+
+/* Section */
+.contact-section {
+  background: #f1eded;
+}
+
+/* Title */
+.title {
+  font-weight: bold;
+}
+
+.underline {
+  width: 50px;
+  height: 3px;
+  background: orange;
+  margin: 10px auto;
+}
+
+/* Contact Info */
+.contact-info .info-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+}
+
+.contact-info i {
+  font-size: 18px;
+  margin-right: 15px;
+  color: #333;
+}
+
+.contact-info p {
+  margin: 0;
+  color: #333;
+  font-size: 15px;
+}
+
+/* Form */
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  outline: none;
+}
+
+.contact-form button {
+  background: black;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: #FFBF00;
+}
+
+/* Footer */
+.footer {
+  background: #222;
+  color: #fff;
+  padding: 15px 0;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.social-icons i {
+    font-size: 26px;
+    color: #333;
+    background: #f1f1f1;
+    padding: 12px;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* Hover Effect */
+.social-icons i:hover {
+    color: #fff;
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* Individual Colors on Hover */
+.social-icons .bi-facebook:hover {
+    background:  #FFBF00;
+}
+
+.social-icons .bi-instagram:hover {
+    background:  #FFBF00;
+}
+
+.social-icons .bi-x:hover {
+    background:  #FFBF00;
+}
